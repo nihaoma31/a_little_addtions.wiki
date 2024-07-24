@@ -1,8 +1,5 @@
 Welcome to the a_little_addtions wiki!
-This mod does allot of things so im gonna go over some cool stuff i added. 
-
-Note if you have installed any ver below 1.0.4 (all ver right now) pls dont uptate the mod above 1.0.3 if you have installed it on a world you have made progress with bc it might destroy you world. I gonna try to fix this prob with my 1.0.4 upt.
-
+This mod does allot of things so im gonna go over some cool stuff i added.
 
 This mod will look cool if you add betterEnd and nullscape as well and other biome mods. But now you might be asking how to use this with betterend if my mod is only forge. Well if you download betteeeEnd with Bclib and a mod called sintra connecter and your profile is forge you can use most fabric mods on forge!! 
 
