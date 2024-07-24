@@ -1,6 +1,9 @@
 Welcome to the a_little_addtions wiki!
 This mod does allot of things so im gonna go over some cool stuff i added. 
 
+This mod will look cool if you add betterEnd and nullscape as well and other biome mods. But now you might be asking how to use this with betterend if my mod is only forge. Well if you download betteeeEnd with Bclib and a mod called sintra connecter and your profile is forge you can use most fabric mods on forge!! 
+
+
 End biomes: they are msotly just glowing fungueses in the end and serves no purpose expect to make the end cooler.
 
 End trees they are  they are msotly just trees in the end and serves no purpose expect to make the end cooler but if you look hard enough you might find a chest.
@@ -11,11 +14,18 @@ withering I and 2: they are enchantments smilliar to fire aspect but withering I
 
 thunderingpulse: its meant to be a bow NOTE that this item do not work so please dont craft it and expect it to work.
 
-Enhanced iron or steel: its used to craft weapons to craft use jei.
+Enhanced iron or steel: its used to craft weapons to craft use jei to wiev recipe.
 
 New paintings: thesse paintings add cool anime pictures and i will plan on ading more.
 
-Emforest or in game called Biome: bascily just a cool biome and same for the rest.
+Emforest or in game called Biome: bascily just a cool biome and same for most of my biomes.
+
+The Endruins: its a quite hard structure i recomend having enchanted diamond if you are not so good at minecarft. But if you are ok at mc you can use lightly enchanted diamond. The structure is insanly hard if you have iron armour and you will most likely die. 
+
+The frosty forest: upcooming
+
+The frostedruins: upcooming structure 
+
 
 
 
