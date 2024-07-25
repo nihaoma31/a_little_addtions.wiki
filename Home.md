@@ -23,9 +23,9 @@ Emforest or in game called Biome: bascily just a cool biome and same for most of
 
 The Endruins: its a quite hard structure i recomend having enchanted diamond if you are not so good at minecarft. But if you are ok at mc you can use lightly enchanted diamond. The structure is insanly hard if you have iron armour and you will most likely die. 
 
-The frosty forest: upcooming
+The frosty forest: realssed in the new upt this is an biome in the end wich as the name says is a frozen forest.
 
-The frostedruins: upcooming structure 
+The frostedruins: upcooming structure this structure spwans in the frosted forest this structure is quite hard smilliar to the end ruins you might need to get a fire res and water breathing potions and some beds. the beds are for blowing up the spwaners in the first room trust me youle need em.
 
 
 
