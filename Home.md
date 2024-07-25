@@ -25,7 +25,9 @@ The Endruins: its a quite hard structure i recomend having enchanted diamond if 
 
 The frosty forest: realssed in the new upt this is an biome in the end wich as the name says is a frozen forest.
 
-The frostedruins: upcooming structure this structure spwans in the frosted forest this structure is quite hard smilliar to the end ruins you might need to get a fire res and water breathing potions and some beds. the beds are for blowing up the spwaners in the first room trust me youle need em.
+The frostedruins: upcooming structure this structure spwans in the frosted forest this structure is quite hard smilliar to the end ruins you might need to get a fire res and water breathing potions and some beds. the beds are for blowing up the spwaners in the first room trust me youle need em. and the last part is where fire res comes in handy. This structure is insanly rare
+
+Fake frosted ruins this is just an fake ver of the frosty ruins.
 
 
 
